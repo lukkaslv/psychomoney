@@ -1,0 +1,420 @@
+/* Основные стили */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: linear-gradient(135deg, #f5f7fa 0%, #e4edf5 100%);
+  min-height: 100vh;
+  color: #1a202c;
+}
+
+.app {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Шапка */
+.header {
+  text-align: center;
+  margin-bottom: 40px;
+  padding: 30px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  border-bottom: 4px solid #4c51bf;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  color: #2d3748;
+  margin-bottom: 10px;
+  background: linear-gradient(90deg, #4c51bf, #805ad5);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  color: #4a5568;
+  margin-bottom: 5px;
+}
+
+.tagline {
+  font-size: 0.9rem;
+  color: #718096;
+  font-style: italic;
+  margin-top: 10px;
+}
+
+/* Статистика */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.stat-card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+  transition: transform 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+}
+
+.stat-value {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #4c51bf;
+  margin-bottom: 5px;
+}
+
+.stat-label {
+  font-size: 0.9rem;
+  color: #718096;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Навигация по упражнениям */
+.exercise-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 30px;
+  padding: 20px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.nav-btn {
+  padding: 12px 20px;
+  border: 2px solid #e2e8f0;
+  background: white;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  flex: 1;
+  min-width: 150px;
+  text-align: left;
+}
+
+.nav-btn:hover {
+  border-color: #4c51bf;
+  background: #f7fafc;
+}
+
+.nav-btn.active {
+  border-color: #4c51bf;
+  background: #4c51bf;
+  color: white;
+}
+
+.nav-btn.completed {
+  border-color: #48bb78;
+  color: #48bb78;
+}
+
+/* Карточка упражнения */
+.exercise-card {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.08);
+}
+
+.exercise-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.exercise-header h2 {
+  font-size: 1.8rem;
+  color: #2d3748;
+  margin: 0;
+}
+
+.exercise-meta {
+  display: flex;
+  gap: 10px;
+}
+
+.duration, .difficulty {
+  padding: 6px 15px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.duration {
+  background: #4c51bf;
+  color: white;
+}
+
+.difficulty {
+  background: #e2e8f0;
+  color: #4a5568;
+}
+
+.exercise-description {
+  font-size: 1.1rem;
+  color: #4a5568;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.cultural-context {
+  background: #f7fafc;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 20px 0;
+  border-left: 4px solid #4c51bf;
+  color: #4a5568;
+}
+
+.metaphor {
+  background: linear-gradient(90deg, rgba(76, 81, 191, 0.1), rgba(128, 90, 213, 0.1));
+  padding: 15px;
+  border-radius: 10px;
+  margin: 20px 0;
+  color: #4c51bf;
+  font-style: italic;
+}
+
+/* Шаги упражнения */
+.steps-container {
+  margin: 30px 0;
+}
+
+.steps-container h3 {
+  margin-bottom: 15px;
+  color: #2d3748;
+}
+
+.step {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+  padding: 15px;
+  background: #f7fafc;
+  border-radius: 10px;
+  transition: all 0.2s ease;
+}
+
+.step:hover {
+  background: #edf2f7;
+}
+
+.step.completed {
+  background: #f0fff4;
+}
+
+.step input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  accent-color: #4c51bf;
+}
+
+.step label {
+  flex: 1;
+  cursor: pointer;
+  line-height: 1.5;
+}
+
+.step.completed label {
+  text-decoration: line-through;
+  color: #718096;
+}
+
+/* Прогресс бар */
+.progress-section {
+  margin: 30px 0;
+}
+
+.progress-bar {
+  height: 8px;
+  background: #e2e8f0;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #4c51bf, #805ad5);
+  border-radius: 4px;
+  transition: width 0.5s ease;
+}
+
+.progress-text {
+  text-align: center;
+  color: #718096;
+  font-size: 0.9rem;
+}
+
+/* Кнопки управления */
+.exercise-controls {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.complete-btn, .next-btn {
+  flex: 1;
+  padding: 16px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.complete-btn {
+  background: linear-gradient(135deg, #4c51bf, #805ad5);
+  color: white;
+}
+
+.complete-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(76, 81, 191, 0.3);
+}
+
+.complete-btn:disabled {
+  background: #cbd5e0;
+  cursor: not-allowed;
+}
+
+.next-btn {
+  background: white;
+  color: #4c51bf;
+  border: 2px solid #e2e8f0;
+}
+
+.next-btn:hover {
+  border-color: #4c51bf;
+  background: #f7fafc;
+}
+
+/* Баннер консультации */
+.consultation-banner {
+  background: linear-gradient(135deg, #2d3748, #4a5568);
+  color: white;
+  padding: 40px;
+  border-radius: 20px;
+  margin-top: 40px;
+  text-align: center;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.1);
+}
+
+.consultation-banner h3 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+}
+
+.consultation-banner p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+  max-width: 600px;
+  margin: 0 auto 20px;
+  line-height: 1.6;
+}
+
+.price {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #68d391;
+  margin: 20px 0;
+}
+
+.consultation-btn {
+  background: white;
+  color: #2d3748;
+  border: none;
+  padding: 18px 40px;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 10px;
+}
+
+.consultation-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 255, 255, 0.2);
+}
+
+/* Футер */
+.footer {
+  text-align: center;
+  padding: 30px;
+  margin-top: 40px;
+  color: #718096;
+  font-size: 0.9rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+.reset-btn {
+  margin-top: 20px;
+  padding: 10px 25px;
+  background: transparent;
+  color: #e53e3e;
+  border: 2px solid #e53e3e;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.reset-btn:hover {
+  background: #e53e3e;
+  color: white;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .app {
+    padding: 15px;
+  }
+  
+  .header h1 {
+    font-size: 2rem;
+  }
+  
+  .stats {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  
+  .exercise-controls {
+    flex-direction: column;
+  }
+  
+  .nav-btn {
+    min-width: 100%;
+  }
+  
+  .exercise-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
